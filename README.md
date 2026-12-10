@@ -14,7 +14,7 @@
 - Titulado en **Administración de Sistemas Informáticos en Red (ASIR)**.
 - Titulado en **Desarrollo de Aplicaciones Web (DAW)** por el IES María Moliner (Segovia).
 - En prácticas hice tareas de gestión en **Microsoft Azure**.
-- Me muevo entre los dos mundos: monto y configuro el entorno, y después programo lo que corre encima.
+- Perfil mixto de sistemas y desarrollo: despliego y mantengo la infraestructura (Linux, Docker, Apache, Azure) y desarrollo las aplicaciones web que corren encima.
 
 ### Stack
 
